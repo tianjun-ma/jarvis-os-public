@@ -1,0 +1,4 @@
+interface:
+  display_name: "Teaching Mode"
+  short_description: "Explain concepts with guided instruction"
+  default_prompt: "Use $teach to explain a concept with guided instruction."

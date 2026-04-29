@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Note"
+  short_description: "Append durable behavioral notes"
+  default_prompt: "Use $memorize to add a durable behavioral note."

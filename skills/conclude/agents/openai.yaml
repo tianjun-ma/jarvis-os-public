@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Conclude"
+  short_description: "Wrap up sessions and update state"
+  default_prompt: "Use $conclude to wrap up a session and update shared state."

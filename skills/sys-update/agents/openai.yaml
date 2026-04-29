@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Update"
+  short_description: "Change shared workflow semantics safely"
+  default_prompt: "Use $sys-update to update shared workflow semantics safely."

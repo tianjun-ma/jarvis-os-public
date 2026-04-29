@@ -1,0 +1,4 @@
+interface:
+  display_name: "Concept Visualize"
+  short_description: "Map ideas into structured visuals"
+  default_prompt: "Use $visualize to map a concept into a structured visual."

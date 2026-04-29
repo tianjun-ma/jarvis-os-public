@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autorun"
+  short_description: "Run batch maintenance loops"
+  default_prompt: "Use $autorun to run batch maintenance loops."

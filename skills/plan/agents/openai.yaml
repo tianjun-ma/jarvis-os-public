@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Plan"
+  short_description: "Lock scope and prioritize current work"
+  default_prompt: "Use $plan to lock scope and set the current session plan."

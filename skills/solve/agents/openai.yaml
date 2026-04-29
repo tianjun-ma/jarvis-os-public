@@ -1,0 +1,4 @@
+interface:
+  display_name: "Problem Solve"
+  short_description: "Work through coding or reasoning tasks"
+  default_prompt: "Use $solve to work through a coding or reasoning task."

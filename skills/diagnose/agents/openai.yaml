@@ -1,0 +1,4 @@
+interface:
+  display_name: "Protocol Diagnose"
+  short_description: "Debug workflow or protocol failures"
+  default_prompt: "Use $diagnose to trace workflow or protocol failures."

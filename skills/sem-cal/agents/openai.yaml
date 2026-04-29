@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic Calibration"
+  short_description: "Clarify vague instructions before acting"
+  default_prompt: "Use $sem-cal to clarify vague instructions before acting."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digest Review"
+  short_description: "Review incoming digest notes"
+  default_prompt: "Use $digest-review to review incoming digest notes."

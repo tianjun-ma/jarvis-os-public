@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Apply"
+  short_description: "Automate or structure applications"
+  default_prompt: "Use $job-apply to structure or automate an application."

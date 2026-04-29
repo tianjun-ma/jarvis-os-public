@@ -1,0 +1,4 @@
+interface:
+  display_name: "State Sync"
+  short_description: "Reload the latest shared state"
+  default_prompt: "Use $sync to refresh the latest shared state without writing."

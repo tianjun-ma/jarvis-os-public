@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workspace Scan"
+  short_description: "Check workspace health and routing"
+  default_prompt: "Use $scan to inspect workspace health and routing coverage."

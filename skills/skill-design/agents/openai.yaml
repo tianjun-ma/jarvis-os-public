@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Design"
+  short_description: "Design or revise a workspace skill"
+  default_prompt: "Use $skill-design to design or revise a workspace skill."

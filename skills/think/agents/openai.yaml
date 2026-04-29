@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cognitive Proxy"
+  short_description: "Review the durable thinking model"
+  default_prompt: "Use $think to review or refine the durable thinking model."

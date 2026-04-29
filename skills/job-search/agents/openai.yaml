@@ -1,0 +1,4 @@
+interface:
+  display_name: "Job Search"
+  short_description: "Discover and filter job opportunities"
+  default_prompt: "Use $job-search to discover and filter job opportunities."

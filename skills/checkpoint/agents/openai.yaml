@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session Checkpoint"
+  short_description: "Capture a reusable handoff snapshot"
+  default_prompt: "Use $checkpoint to save a session handoff snapshot."

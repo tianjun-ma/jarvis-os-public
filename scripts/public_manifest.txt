@@ -1,0 +1,42 @@
+# Jarvis OS — Public Repo File Manifest
+# Lines starting with # are comments
+# Directories end with /
+# Glob patterns supported
+
+# Framework: Skills (Claude Code)
+.claude/commands/*.md
+
+# Framework: Skills (Codex / LLM-agnostic)
+skills/
+
+# Framework: Hooks
+.claude/hooks/check_routing.py
+
+# Framework: Verification scripts
+system/tools/jarvis/verify_bootstrap.py
+system/tools/jarvis/verify_routes.py
+system/tools/jarvis/verify_log_event.py
+system/tools/jarvis/verify_skills.py
+
+# Governance (sanitized — profile.md excluded)
+CLAUDE.md
+AGENTS.md
+WORKSPACE.md
+README.md
+
+# Protocols
+config/protocols/
+
+# Smoke test
+config/smoke-test.md
+
+# Design docs (public-safe)
+system/outputs/drafts/85-jarvis-os-test-report.md
+system/outputs/drafts/86-jarvis-doctor-runtime-interface.md
+
+# Concept docs (learner layer)
+docs/
+
+# Publish tooling
+scripts/publish_public.py
+scripts/public_manifest.txt

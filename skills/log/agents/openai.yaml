@@ -1,0 +1,4 @@
+interface:
+  display_name: "History Log"
+  short_description: "Inspect daily, weekly, or change logs"
+  default_prompt: "Use $log to inspect history, daily notes, or changes."

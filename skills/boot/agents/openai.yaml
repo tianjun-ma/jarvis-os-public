@@ -1,0 +1,6 @@
+interface:
+  display_name: "Workspace Boot"
+  short_description: "Initialize sessions from shared state"
+  default_prompt: "Use $boot to initialize the workspace and report the current focus."
+policy:
+  allow_implicit_invocation: true

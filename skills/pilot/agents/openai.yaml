@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pilot Loop"
+  short_description: "Run the weekly inspection loop"
+  default_prompt: "Use $pilot to run the weekly inspection loop."

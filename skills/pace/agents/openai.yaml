@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pacing Selector"
+  short_description: "Choose output granularity"
+  default_prompt: "Use $pace to choose the right output granularity."

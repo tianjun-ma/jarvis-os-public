@@ -1,0 +1,4 @@
+interface:
+  display_name: "JD Analysis"
+  short_description: "Analyze a job description for fit"
+  default_prompt: "Use $jd to analyze a job description for fit."

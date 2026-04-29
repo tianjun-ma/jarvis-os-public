@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Builder"
+  short_description: "Turn experience into resume bullets"
+  default_prompt: "Use $resume to turn experience into resume bullets."

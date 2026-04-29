@@ -1,0 +1,6 @@
+interface:
+  display_name: "Approval Apply"
+  short_description: "Review changes before any write"
+  default_prompt: "Use $apply to present a change brief before editing files."
+policy:
+  allow_implicit_invocation: true

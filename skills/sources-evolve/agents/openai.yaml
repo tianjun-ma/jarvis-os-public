@@ -1,0 +1,4 @@
+interface:
+  display_name: "Source Evolution"
+  short_description: "Improve the sources registry over time"
+  default_prompt: "Use $sources-evolve to improve the sources registry over time."

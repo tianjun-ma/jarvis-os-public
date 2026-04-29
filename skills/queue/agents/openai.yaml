@@ -1,0 +1,4 @@
+interface:
+  display_name: "Queue Manager"
+  short_description: "Manage the shared note queue"
+  default_prompt: "Use $queue to triage and manage the shared note queue."

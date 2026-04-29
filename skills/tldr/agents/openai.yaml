@@ -1,0 +1,4 @@
+interface:
+  display_name: "User TL;DR"
+  short_description: "Summarize changes from the user view"
+  default_prompt: "Use $tldr to summarize changes from the user view."

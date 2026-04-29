@@ -1,0 +1,4 @@
+interface:
+  display_name: "Algo Prep"
+  short_description: "Prepare interview-style algorithm drills"
+  default_prompt: "Use $algo-prep to prepare interview-style algorithm drills."

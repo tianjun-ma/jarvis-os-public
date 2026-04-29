@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sanity Retro"
+  short_description: "Run a mid-session reality check"
+  default_prompt: "Use $retro to run a mid-session sanity check."

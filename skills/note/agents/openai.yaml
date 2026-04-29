@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-domain Note"
+  short_description: "Capture notes into the shared queue"
+  default_prompt: "Use $note to capture a note into the shared queue."
